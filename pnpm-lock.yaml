@@ -83,7 +83,7 @@ importers:
     dependencies:
       '@wordpress/boot':
         specifier: 0.11.0
-        version: 0.11.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+        version: 0.11.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/data':
         specifier: 10.44.0
         version: 10.44.0(react@19.3.1)
@@ -2308,6 +2308,9 @@ packages:
 
   '@types/esrecurse@4.3.1':
     resolution: {integrity: sha512-xJBAbDifo5hpffDBuHl0Y8ywswbiAp/Wi7Y/GtAgSlZyIABppyurxVueOPE8LUQOxdlgi6Zqce7uoEpqNTeiUw==}
+
+  '@types/estree@1.0.11':
+    resolution: {integrity: sha512-YBdNe5JcjYR0sPhJW1QIeRCmI11YhYvaRuGCs9+WCeTTb+Yhb2BE2XMe5/wAqF10FK5g3+q1PDhQABfT7aX0gg==}
 
   '@types/estree@1.0.9':
     resolution: {integrity: sha512-GhdPgy1el4/ImP05X05Uw4cw2/M93BCUmnEvWZNStlCzEKME4Fkk+YpoA5OiHNQmoS7Cafb8Xa3Pya8m1Qrzeg==}
@@ -6720,6 +6723,12 @@ packages:
     peerDependencies:
       postcss: ^8.4.31
 
+  postcss-safe-parser@7.1.0:
+    resolution: {integrity: sha512-1WzZxRLaAFwEh6Do+zyGpjWV3nGJNxxhuh7Ubu/q1ICImMgZJnLwhoaEpRbG4pJppp2Y1ncL9ffA2f+LhrefQg==}
+    engines: {node: '>=18.0'}
+    peerDependencies:
+      postcss: ^8.4.31
+
   postcss-scss@4.0.9:
     resolution: {integrity: sha512-AjKOeiwAitL/MXxQW2DliT28EKukvvbEWx3LBmJIRN8KfBGZbRTxNYW0kSqi1COiTZ57nZ9NW06S6ux//N1c9A==}
     engines: {node: '>=12.0'}
@@ -7714,6 +7723,10 @@ packages:
   tabbable@6.4.0:
     resolution: {integrity: sha512-05PUHKSNE8ou2dwIxTngl4EzcnsCDZGJ/iCLtDflR/SHB/ny14rXc+qU5P4mG9JkusiV7EivzY9Mhm55AzAvCg==}
 
+  table@6.10.2:
+    resolution: {integrity: sha512-8hxlFbKvz0li0OBM24GXVZjoY+tUweFlcLAiJVoSSg9+J/SyigcLPcNDcq9uIH6GaB1P6YN4WLPFblhWxetPHQ==}
+    engines: {node: '>=10.0.0'}
+
   table@6.9.0:
     resolution: {integrity: sha512-9kY+CygyYM6j02t5YFHbNz2FN5QmYGv9zAjVp4lCDjlCw7amdckXlEt/bjMhUIfj4ThGRE4gCUH5+yGnNuPo5A==}
     engines: {node: '>=10.0.0'}
@@ -8337,9 +8350,6 @@ packages:
     engines: {node: '>=18.0.0'}
     peerDependencies:
       zod: ^3.25.0 || ^4.0.0
-
-  zod@3.25.76:
-    resolution: {integrity: sha512-gzUt/qt81nXsFGKIFcC3YnfEAx5NkunCfnDlvuBSSFS02bcXu4Lmea0AFIUwbLWxWPx3d9p8S5QoaujKcNQxcQ==}
 
   zod@4.6.7:
     resolution: {integrity: sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==}
@@ -9203,20 +9213,6 @@ snapshots:
       '@types/react': 18.3.28
       date-fns: 3.6.0
 
-  '@base-ui/react@1.4.1(@date-fns/tz@1.4.1)(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)':
-    dependencies:
-      '@babel/runtime': 7.29.2
-      '@base-ui/utils': 0.2.8(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
-      '@floating-ui/react-dom': 2.1.8(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
-      '@floating-ui/utils': 0.2.11
-      react: 19.3.1
-      react-dom: 18.3.1(react@19.3.1)
-      use-sync-external-store: 1.6.0(react@19.3.1)
-    optionalDependencies:
-      '@date-fns/tz': 1.4.1
-      '@types/react': 18.3.28
-      date-fns: 3.6.0
-
   '@base-ui/react@1.4.1(@date-fns/tz@1.4.1)(@types/react@18.3.28)(date-fns@4.1.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@babel/runtime': 7.29.2
@@ -9231,7 +9227,7 @@ snapshots:
       '@types/react': 18.3.28
       date-fns: 4.1.0
 
-  '@base-ui/react@1.4.1(@date-fns/tz@1.4.1)(@types/react@18.3.28)(date-fns@4.1.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)':
+  '@base-ui/react@1.4.1(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@babel/runtime': 7.29.2
       '@base-ui/utils': 0.2.8(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
@@ -9241,7 +9237,19 @@ snapshots:
       react-dom: 18.3.1(react@19.3.1)
       use-sync-external-store: 1.6.0(react@19.3.1)
     optionalDependencies:
-      '@date-fns/tz': 1.4.1
+      '@types/react': 18.3.28
+      date-fns: 3.6.0
+
+  '@base-ui/react@1.4.1(@types/react@18.3.28)(date-fns@4.1.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@babel/runtime': 7.29.2
+      '@base-ui/utils': 0.2.8(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
+      '@floating-ui/react-dom': 2.1.8(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
+      '@floating-ui/utils': 0.2.11
+      react: 19.3.1
+      react-dom: 18.3.1(react@19.3.1)
+      use-sync-external-store: 1.6.0(react@19.3.1)
+    optionalDependencies:
       '@types/react': 18.3.28
       date-fns: 4.1.0
 
@@ -11089,11 +11097,14 @@ snapshots:
 
   '@types/eslint@9.6.1':
     dependencies:
-      '@types/estree': 1.0.9
+      '@types/estree': 1.0.11
       '@types/json-schema': 7.0.15
     optional: true
 
   '@types/esrecurse@4.3.1': {}
+
+  '@types/estree@1.0.11':
+    optional: true
 
   '@types/estree@1.0.9': {}
 
@@ -11764,7 +11775,7 @@ snapshots:
       - stylelint
       - supports-color
 
-  '@wordpress/admin-ui@1.12.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
+  '@wordpress/admin-ui@1.12.0(@emotion/is-prop-valid@1.4.0)(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
     dependencies:
       '@wordpress/base-styles': 6.20.0
       '@wordpress/components': 32.6.0(@emotion/is-prop-valid@1.4.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
@@ -11772,7 +11783,7 @@ snapshots:
       '@wordpress/i18n': 6.18.0
       '@wordpress/private-apis': 1.45.0
       '@wordpress/route': 0.10.0(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
-      '@wordpress/ui': 0.11.0(@date-fns/tz@1.4.1)(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/ui': 0.11.0(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       clsx: 2.1.1
       react: 19.3.1
     transitivePeerDependencies:
@@ -11803,14 +11814,14 @@ snapshots:
       - stylelint
       - supports-color
 
-  '@wordpress/admin-ui@2.0.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
+  '@wordpress/admin-ui@2.0.0(@emotion/is-prop-valid@1.4.0)(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
     dependencies:
       '@wordpress/components': 33.0.0(@emotion/is-prop-valid@1.4.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
       '@wordpress/element': 6.45.0
       '@wordpress/i18n': 6.18.0
       '@wordpress/private-apis': 1.45.0
       '@wordpress/route': 0.11.0(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
-      '@wordpress/ui': 0.12.0(@date-fns/tz@1.4.1)(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/ui': 0.12.0(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       clsx: 2.1.1
       react: 19.3.1
     transitivePeerDependencies:
@@ -11918,71 +11929,6 @@ snapshots:
       - stylelint
       - supports-color
 
-  '@wordpress/block-editor@15.18.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
-    dependencies:
-      '@react-spring/web': 9.7.5(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
-      '@wordpress/a11y': 4.45.0
-      '@wordpress/base-styles': 7.0.0
-      '@wordpress/blob': 4.45.0
-      '@wordpress/block-serialization-default-parser': 5.45.0
-      '@wordpress/blocks': 15.18.0(react@19.3.1)
-      '@wordpress/commands': 1.45.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
-      '@wordpress/components': 33.0.0(@emotion/is-prop-valid@1.4.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
-      '@wordpress/compose': 7.45.0(react@19.3.1)
-      '@wordpress/data': 10.45.0(react@19.3.1)
-      '@wordpress/dataviews': 14.2.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
-      '@wordpress/date': 5.45.0
-      '@wordpress/deprecated': 4.45.0
-      '@wordpress/dom': 4.45.0
-      '@wordpress/element': 6.45.0
-      '@wordpress/escape-html': 3.45.0
-      '@wordpress/global-styles-engine': 1.12.0(react@19.3.1)
-      '@wordpress/hooks': 4.45.0
-      '@wordpress/html-entities': 4.45.0
-      '@wordpress/i18n': 6.18.0
-      '@wordpress/icons': 13.0.0(react@19.3.1)
-      '@wordpress/image-cropper': 1.9.0(@emotion/is-prop-valid@1.4.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
-      '@wordpress/interactivity': 6.45.0
-      '@wordpress/is-shallow-equal': 5.45.0
-      '@wordpress/keyboard-shortcuts': 5.45.0(react@19.3.1)
-      '@wordpress/keycodes': 4.45.0
-      '@wordpress/notices': 5.45.0(@emotion/is-prop-valid@1.4.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
-      '@wordpress/preferences': 4.45.0(@emotion/is-prop-valid@1.4.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
-      '@wordpress/priority-queue': 3.45.0
-      '@wordpress/private-apis': 1.45.0
-      '@wordpress/rich-text': 7.45.0(react@19.3.1)
-      '@wordpress/style-engine': 2.45.0
-      '@wordpress/token-list': 3.45.0
-      '@wordpress/ui': 0.12.0(@date-fns/tz@1.4.1)(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
-      '@wordpress/upload-media': 0.30.0(@emotion/is-prop-valid@1.4.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
-      '@wordpress/url': 4.45.0
-      '@wordpress/warning': 3.45.0
-      '@wordpress/wordcount': 4.45.0
-      change-case: 4.1.2
-      clsx: 2.1.1
-      colord: 2.9.3
-      deepmerge: 4.3.1
-      diff: 4.0.4
-      fast-deep-equal: 3.1.3
-      memize: 2.1.1
-      parsel-js: 1.2.2
-      postcss: 8.5.34
-      postcss-prefix-selector: 1.16.1(postcss@8.5.34)
-      postcss-urlrebase: 1.4.0(postcss@8.5.34)
-      react: 19.3.1
-      react-autosize-textarea: 7.1.0(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
-      react-dom: 18.3.1(react@19.3.1)
-      react-easy-crop: 5.5.7(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
-      remove-accents: 0.5.0
-    transitivePeerDependencies:
-      - '@date-fns/tz'
-      - '@emotion/is-prop-valid'
-      - '@types/react'
-      - '@types/react-dom'
-      - date-fns
-      - stylelint
-      - supports-color
-
   '@wordpress/block-editor@15.18.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@4.1.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(stylelint@16.26.1(typescript@6.0.3))':
     dependencies:
       '@react-spring/web': 9.7.5(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -12048,7 +11994,7 @@ snapshots:
       - stylelint
       - supports-color
 
-  '@wordpress/block-editor@15.18.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
+  '@wordpress/block-editor@15.18.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
     dependencies:
       '@react-spring/web': 9.7.5(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
       '@wordpress/a11y': 4.45.0
@@ -12060,7 +12006,7 @@ snapshots:
       '@wordpress/components': 33.0.0(@emotion/is-prop-valid@1.4.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
       '@wordpress/compose': 7.45.0(react@19.3.1)
       '@wordpress/data': 10.45.0(react@19.3.1)
-      '@wordpress/dataviews': 14.2.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/dataviews': 14.2.0(@emotion/is-prop-valid@1.4.0)(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/date': 5.45.0
       '@wordpress/deprecated': 4.45.0
       '@wordpress/dom': 4.45.0
@@ -12083,7 +12029,72 @@ snapshots:
       '@wordpress/rich-text': 7.45.0(react@19.3.1)
       '@wordpress/style-engine': 2.45.0
       '@wordpress/token-list': 3.45.0
-      '@wordpress/ui': 0.12.0(@date-fns/tz@1.4.1)(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/ui': 0.12.0(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/upload-media': 0.30.0(@emotion/is-prop-valid@1.4.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
+      '@wordpress/url': 4.45.0
+      '@wordpress/warning': 3.45.0
+      '@wordpress/wordcount': 4.45.0
+      change-case: 4.1.2
+      clsx: 2.1.1
+      colord: 2.9.3
+      deepmerge: 4.3.1
+      diff: 4.0.4
+      fast-deep-equal: 3.1.3
+      memize: 2.1.1
+      parsel-js: 1.2.2
+      postcss: 8.5.34
+      postcss-prefix-selector: 1.16.1(postcss@8.5.34)
+      postcss-urlrebase: 1.4.0(postcss@8.5.34)
+      react: 19.3.1
+      react-autosize-textarea: 7.1.0(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
+      react-dom: 18.3.1(react@19.3.1)
+      react-easy-crop: 5.5.7(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
+      remove-accents: 0.5.0
+    transitivePeerDependencies:
+      - '@date-fns/tz'
+      - '@emotion/is-prop-valid'
+      - '@types/react'
+      - '@types/react-dom'
+      - date-fns
+      - stylelint
+      - supports-color
+
+  '@wordpress/block-editor@15.18.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
+    dependencies:
+      '@react-spring/web': 9.7.5(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
+      '@wordpress/a11y': 4.45.0
+      '@wordpress/base-styles': 7.0.0
+      '@wordpress/blob': 4.45.0
+      '@wordpress/block-serialization-default-parser': 5.45.0
+      '@wordpress/blocks': 15.18.0(react@19.3.1)
+      '@wordpress/commands': 1.45.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
+      '@wordpress/components': 33.0.0(@emotion/is-prop-valid@1.4.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
+      '@wordpress/compose': 7.45.0(react@19.3.1)
+      '@wordpress/data': 10.45.0(react@19.3.1)
+      '@wordpress/dataviews': 14.2.0(@emotion/is-prop-valid@1.4.0)(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/date': 5.45.0
+      '@wordpress/deprecated': 4.45.0
+      '@wordpress/dom': 4.45.0
+      '@wordpress/element': 6.45.0
+      '@wordpress/escape-html': 3.45.0
+      '@wordpress/global-styles-engine': 1.12.0(react@19.3.1)
+      '@wordpress/hooks': 4.45.0
+      '@wordpress/html-entities': 4.45.0
+      '@wordpress/i18n': 6.18.0
+      '@wordpress/icons': 13.0.0(react@19.3.1)
+      '@wordpress/image-cropper': 1.9.0(@emotion/is-prop-valid@1.4.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
+      '@wordpress/interactivity': 6.45.0
+      '@wordpress/is-shallow-equal': 5.45.0
+      '@wordpress/keyboard-shortcuts': 5.45.0(react@19.3.1)
+      '@wordpress/keycodes': 4.45.0
+      '@wordpress/notices': 5.45.0(@emotion/is-prop-valid@1.4.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
+      '@wordpress/preferences': 4.45.0(@emotion/is-prop-valid@1.4.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
+      '@wordpress/priority-queue': 3.45.0
+      '@wordpress/private-apis': 1.45.0
+      '@wordpress/rich-text': 7.45.0(react@19.3.1)
+      '@wordpress/style-engine': 2.45.0
+      '@wordpress/token-list': 3.45.0
+      '@wordpress/ui': 0.12.0(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/upload-media': 0.30.0(@emotion/is-prop-valid@1.4.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
       '@wordpress/url': 4.45.0
       '@wordpress/warning': 3.45.0
@@ -12211,24 +12222,24 @@ snapshots:
       - stylelint
       - supports-color
 
-  '@wordpress/boot@0.11.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
+  '@wordpress/boot@0.11.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
     dependencies:
       '@wordpress/a11y': 4.45.0
-      '@wordpress/admin-ui': 1.12.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/admin-ui': 1.12.0(@emotion/is-prop-valid@1.4.0)(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/base-styles': 6.20.0
       '@wordpress/commands': 1.45.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
       '@wordpress/components': 32.6.0(@emotion/is-prop-valid@1.4.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
       '@wordpress/compose': 7.45.0(react@19.3.1)
-      '@wordpress/core-data': 7.45.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/core-data': 7.45.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/data': 10.44.0(react@19.3.1)
-      '@wordpress/editor': 14.45.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/editor': 14.45.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/element': 6.45.0
       '@wordpress/html-entities': 4.45.0
       '@wordpress/i18n': 6.18.0
       '@wordpress/icons': 12.2.0(react@19.3.1)
       '@wordpress/keyboard-shortcuts': 5.45.0(react@19.3.1)
       '@wordpress/keycodes': 4.45.0
-      '@wordpress/lazy-editor': 1.11.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/lazy-editor': 1.11.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/notices': 5.45.0(@emotion/is-prop-valid@1.4.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
       '@wordpress/primitives': 4.45.0(react@19.3.1)
       '@wordpress/private-apis': 1.45.0
@@ -12649,40 +12660,6 @@ snapshots:
       - stylelint
       - supports-color
 
-  '@wordpress/core-data@7.45.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
-    dependencies:
-      '@wordpress/api-fetch': 7.45.0
-      '@wordpress/block-editor': 15.18.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
-      '@wordpress/blocks': 15.18.0(react@19.3.1)
-      '@wordpress/compose': 7.45.0(react@19.3.1)
-      '@wordpress/data': 10.45.0(react@19.3.1)
-      '@wordpress/deprecated': 4.45.0
-      '@wordpress/element': 6.45.0
-      '@wordpress/html-entities': 4.45.0
-      '@wordpress/i18n': 6.18.0
-      '@wordpress/is-shallow-equal': 5.45.0
-      '@wordpress/private-apis': 1.45.0
-      '@wordpress/rich-text': 7.45.0(react@19.3.1)
-      '@wordpress/sync': 1.45.0
-      '@wordpress/undo-manager': 1.45.0
-      '@wordpress/url': 4.45.0
-      '@wordpress/warning': 3.45.0
-      change-case: 4.1.2
-      equivalent-key-map: 0.2.2
-      fast-deep-equal: 3.1.3
-      memize: 2.1.1
-      react: 19.3.1
-      react-dom: 18.3.1(react@19.3.1)
-      uuid: 9.0.1
-    transitivePeerDependencies:
-      - '@date-fns/tz'
-      - '@emotion/is-prop-valid'
-      - '@types/react'
-      - '@types/react-dom'
-      - date-fns
-      - stylelint
-      - supports-color
-
   '@wordpress/core-data@7.45.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@4.1.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(stylelint@16.26.1(typescript@6.0.3))':
     dependencies:
       '@wordpress/api-fetch': 7.45.0
@@ -12717,10 +12694,44 @@ snapshots:
       - stylelint
       - supports-color
 
-  '@wordpress/core-data@7.45.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
+  '@wordpress/core-data@7.45.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
     dependencies:
       '@wordpress/api-fetch': 7.45.0
-      '@wordpress/block-editor': 15.18.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/block-editor': 15.18.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/blocks': 15.18.0(react@19.3.1)
+      '@wordpress/compose': 7.45.0(react@19.3.1)
+      '@wordpress/data': 10.45.0(react@19.3.1)
+      '@wordpress/deprecated': 4.45.0
+      '@wordpress/element': 6.45.0
+      '@wordpress/html-entities': 4.45.0
+      '@wordpress/i18n': 6.18.0
+      '@wordpress/is-shallow-equal': 5.45.0
+      '@wordpress/private-apis': 1.45.0
+      '@wordpress/rich-text': 7.45.0(react@19.3.1)
+      '@wordpress/sync': 1.45.0
+      '@wordpress/undo-manager': 1.45.0
+      '@wordpress/url': 4.45.0
+      '@wordpress/warning': 3.45.0
+      change-case: 4.1.2
+      equivalent-key-map: 0.2.2
+      fast-deep-equal: 3.1.3
+      memize: 2.1.1
+      react: 19.3.1
+      react-dom: 18.3.1(react@19.3.1)
+      uuid: 9.0.1
+    transitivePeerDependencies:
+      - '@date-fns/tz'
+      - '@emotion/is-prop-valid'
+      - '@types/react'
+      - '@types/react-dom'
+      - date-fns
+      - stylelint
+      - supports-color
+
+  '@wordpress/core-data@7.45.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
+    dependencies:
+      '@wordpress/api-fetch': 7.45.0
+      '@wordpress/block-editor': 15.18.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/blocks': 15.18.0(react@19.3.1)
       '@wordpress/compose': 7.45.0(react@19.3.1)
       '@wordpress/data': 10.45.0(react@19.3.1)
@@ -12855,7 +12866,7 @@ snapshots:
       - stylelint
       - supports-color
 
-  '@wordpress/dataviews@14.2.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
+  '@wordpress/dataviews@14.2.0(@emotion/is-prop-valid@1.4.0)(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
     dependencies:
       '@ariakit/react': 0.4.26(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
       '@wordpress/base-styles': 7.0.0
@@ -12870,7 +12881,7 @@ snapshots:
       '@wordpress/keycodes': 4.45.0
       '@wordpress/primitives': 4.45.0(react@19.3.1)
       '@wordpress/private-apis': 1.45.0
-      '@wordpress/ui': 0.12.0(@date-fns/tz@1.4.1)(@types/react@18.3.28)(date-fns@4.1.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/ui': 0.12.0(@types/react@18.3.28)(date-fns@4.1.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/warning': 3.45.0
       clsx: 2.1.1
       colord: 2.9.3
@@ -13001,50 +13012,50 @@ snapshots:
       - stylelint
       - supports-color
 
-  '@wordpress/editor@14.45.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
+  '@wordpress/editor@14.45.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
     dependencies:
       '@wordpress/a11y': 4.45.0
       '@wordpress/api-fetch': 7.45.0
       '@wordpress/base-styles': 7.0.0
       '@wordpress/blob': 4.45.0
-      '@wordpress/block-editor': 15.18.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/block-editor': 15.18.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/block-serialization-default-parser': 5.45.0
       '@wordpress/blocks': 15.18.0(react@19.3.1)
       '@wordpress/commands': 1.45.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
       '@wordpress/components': 33.0.0(@emotion/is-prop-valid@1.4.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
       '@wordpress/compose': 7.45.0(react@19.3.1)
-      '@wordpress/core-data': 7.45.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/core-data': 7.45.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/data': 10.45.0(react@19.3.1)
-      '@wordpress/dataviews': 14.2.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/dataviews': 14.2.0(@emotion/is-prop-valid@1.4.0)(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/date': 5.45.0
       '@wordpress/deprecated': 4.45.0
       '@wordpress/dom': 4.45.0
       '@wordpress/element': 6.45.0
-      '@wordpress/fields': 0.37.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/fields': 0.37.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/global-styles-engine': 1.12.0(react@19.3.1)
-      '@wordpress/global-styles-ui': 1.12.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/global-styles-ui': 1.12.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/hooks': 4.45.0
       '@wordpress/html-entities': 4.45.0
       '@wordpress/i18n': 6.18.0
       '@wordpress/icons': 13.0.0(react@19.3.1)
-      '@wordpress/interface': 9.30.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/interface': 9.30.0(@emotion/is-prop-valid@1.4.0)(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/keyboard-shortcuts': 5.45.0(react@19.3.1)
       '@wordpress/keycodes': 4.45.0
-      '@wordpress/media-editor': 0.8.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
-      '@wordpress/media-fields': 0.10.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
-      '@wordpress/media-utils': 5.45.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/media-editor': 0.8.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/media-fields': 0.10.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/media-utils': 5.45.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/notices': 5.45.0(@emotion/is-prop-valid@1.4.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
-      '@wordpress/patterns': 2.45.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/patterns': 2.45.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/plugins': 7.45.0(@emotion/is-prop-valid@1.4.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
       '@wordpress/preferences': 4.45.0(@emotion/is-prop-valid@1.4.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
       '@wordpress/private-apis': 1.45.0
-      '@wordpress/reusable-blocks': 5.45.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/reusable-blocks': 5.45.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/rich-text': 7.45.0(react@19.3.1)
       '@wordpress/server-side-render': 6.21.0(@emotion/is-prop-valid@1.4.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
-      '@wordpress/ui': 0.12.0(@date-fns/tz@1.4.1)(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/ui': 0.12.0(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/upload-media': 0.30.0(@emotion/is-prop-valid@1.4.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
       '@wordpress/url': 4.45.0
-      '@wordpress/views': 1.12.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/views': 1.12.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/warning': 3.45.0
       '@wordpress/wordcount': 4.45.0
       change-case: 4.1.2
@@ -13246,7 +13257,7 @@ snapshots:
       - stylelint
       - supports-color
 
-  '@wordpress/fields@0.37.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
+  '@wordpress/fields@0.37.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
     dependencies:
       '@react-spring/web': 9.7.5(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
       '@wordpress/api-fetch': 7.45.0
@@ -13255,22 +13266,22 @@ snapshots:
       '@wordpress/blocks': 15.18.0(react@19.3.1)
       '@wordpress/components': 33.0.0(@emotion/is-prop-valid@1.4.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
       '@wordpress/compose': 7.45.0(react@19.3.1)
-      '@wordpress/core-data': 7.45.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/core-data': 7.45.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/data': 10.45.0(react@19.3.1)
-      '@wordpress/dataviews': 14.2.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/dataviews': 14.2.0(@emotion/is-prop-valid@1.4.0)(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/date': 5.45.0
       '@wordpress/element': 6.45.0
       '@wordpress/hooks': 4.45.0
       '@wordpress/html-entities': 4.45.0
       '@wordpress/i18n': 6.18.0
       '@wordpress/icons': 13.0.0(react@19.3.1)
-      '@wordpress/media-utils': 5.45.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/media-utils': 5.45.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/notices': 5.45.0(@emotion/is-prop-valid@1.4.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
-      '@wordpress/patterns': 2.45.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/patterns': 2.45.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/primitives': 4.45.0(react@19.3.1)
       '@wordpress/private-apis': 1.45.0
       '@wordpress/router': 1.45.0(react@19.3.1)
-      '@wordpress/ui': 0.12.0(@date-fns/tz@1.4.1)(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/ui': 0.12.0(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/url': 4.45.0
       '@wordpress/warning': 3.45.0
       '@wordpress/wordcount': 4.45.0
@@ -13349,16 +13360,16 @@ snapshots:
       - stylelint
       - supports-color
 
-  '@wordpress/global-styles-ui@1.12.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
+  '@wordpress/global-styles-ui@1.12.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
     dependencies:
       '@wordpress/a11y': 4.45.0
       '@wordpress/api-fetch': 7.45.0
       '@wordpress/base-styles': 7.0.0
-      '@wordpress/block-editor': 15.18.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/block-editor': 15.18.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/blocks': 15.18.0(react@19.3.1)
       '@wordpress/components': 33.0.0(@emotion/is-prop-valid@1.4.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
       '@wordpress/compose': 7.45.0(react@19.3.1)
-      '@wordpress/core-data': 7.45.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/core-data': 7.45.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/data': 10.45.0(react@19.3.1)
       '@wordpress/date': 5.45.0
       '@wordpress/element': 6.45.0
@@ -13489,10 +13500,10 @@ snapshots:
       - stylelint
       - supports-color
 
-  '@wordpress/interface@9.30.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
+  '@wordpress/interface@9.30.0(@emotion/is-prop-valid@1.4.0)(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
     dependencies:
       '@wordpress/a11y': 4.45.0
-      '@wordpress/admin-ui': 2.0.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/admin-ui': 2.0.0(@emotion/is-prop-valid@1.4.0)(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/base-styles': 7.0.0
       '@wordpress/components': 33.0.0(@emotion/is-prop-valid@1.4.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
       '@wordpress/compose': 7.45.0(react@19.3.1)
@@ -13568,16 +13579,16 @@ snapshots:
       - stylelint
       - supports-color
 
-  '@wordpress/lazy-editor@1.11.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
+  '@wordpress/lazy-editor@1.11.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
     dependencies:
       '@wordpress/asset-loader': 1.11.0
       '@wordpress/base-styles': 7.0.0
-      '@wordpress/block-editor': 15.18.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/block-editor': 15.18.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/blocks': 15.18.0(react@19.3.1)
       '@wordpress/components': 33.0.0(@emotion/is-prop-valid@1.4.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
-      '@wordpress/core-data': 7.45.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/core-data': 7.45.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/data': 10.45.0(react@19.3.1)
-      '@wordpress/editor': 14.45.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/editor': 14.45.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/element': 6.45.0
       '@wordpress/global-styles-engine': 1.12.0(react@19.3.1)
       '@wordpress/i18n': 6.18.0
@@ -13621,21 +13632,21 @@ snapshots:
       - stylelint
       - supports-color
 
-  '@wordpress/media-editor@0.8.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
+  '@wordpress/media-editor@0.8.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
     dependencies:
       '@wordpress/api-fetch': 7.45.0
       '@wordpress/base-styles': 7.0.0
       '@wordpress/components': 33.0.0(@emotion/is-prop-valid@1.4.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
-      '@wordpress/core-data': 7.45.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/core-data': 7.45.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/data': 10.45.0(react@19.3.1)
-      '@wordpress/dataviews': 14.2.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/dataviews': 14.2.0(@emotion/is-prop-valid@1.4.0)(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/element': 6.45.0
       '@wordpress/i18n': 6.18.0
       '@wordpress/icons': 13.0.0(react@19.3.1)
-      '@wordpress/interface': 9.30.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/interface': 9.30.0(@emotion/is-prop-valid@1.4.0)(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/notices': 5.45.0(@emotion/is-prop-valid@1.4.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
       '@wordpress/private-apis': 1.45.0
-      '@wordpress/ui': 0.12.0(@date-fns/tz@1.4.1)(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/ui': 0.12.0(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       clsx: 2.1.1
       gl-matrix: 3.4.4
       react: 19.3.1
@@ -13675,14 +13686,14 @@ snapshots:
       - stylelint
       - supports-color
 
-  '@wordpress/media-fields@0.10.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
+  '@wordpress/media-fields@0.10.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
     dependencies:
       '@wordpress/base-styles': 7.0.0
       '@wordpress/components': 33.0.0(@emotion/is-prop-valid@1.4.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
       '@wordpress/compose': 7.45.0(react@19.3.1)
-      '@wordpress/core-data': 7.45.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/core-data': 7.45.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/data': 10.45.0(react@19.3.1)
-      '@wordpress/dataviews': 14.2.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/dataviews': 14.2.0(@emotion/is-prop-valid@1.4.0)(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/date': 5.45.0
       '@wordpress/element': 6.45.0
       '@wordpress/i18n': 6.18.0
@@ -13730,23 +13741,23 @@ snapshots:
       - stylelint
       - supports-color
 
-  '@wordpress/media-utils@5.45.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
+  '@wordpress/media-utils@5.45.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
     dependencies:
       '@wordpress/api-fetch': 7.45.0
       '@wordpress/base-styles': 7.0.0
       '@wordpress/blob': 4.45.0
       '@wordpress/components': 33.0.0(@emotion/is-prop-valid@1.4.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
-      '@wordpress/core-data': 7.45.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/core-data': 7.45.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/data': 10.45.0(react@19.3.1)
-      '@wordpress/dataviews': 14.2.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/dataviews': 14.2.0(@emotion/is-prop-valid@1.4.0)(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/element': 6.45.0
       '@wordpress/i18n': 6.18.0
       '@wordpress/icons': 13.0.0(react@19.3.1)
-      '@wordpress/media-fields': 0.10.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/media-fields': 0.10.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/notices': 5.45.0(@emotion/is-prop-valid@1.4.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
       '@wordpress/private-apis': 1.45.0
-      '@wordpress/ui': 0.12.0(@date-fns/tz@1.4.1)(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
-      '@wordpress/views': 1.12.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/ui': 0.12.0(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/views': 1.12.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       clsx: 2.1.1
       react: 19.3.1
     transitivePeerDependencies:
@@ -13815,15 +13826,15 @@ snapshots:
       - stylelint
       - supports-color
 
-  '@wordpress/patterns@2.45.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
+  '@wordpress/patterns@2.45.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
     dependencies:
       '@wordpress/a11y': 4.45.0
       '@wordpress/base-styles': 7.0.0
-      '@wordpress/block-editor': 15.18.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/block-editor': 15.18.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/blocks': 15.18.0(react@19.3.1)
       '@wordpress/components': 33.0.0(@emotion/is-prop-valid@1.4.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
       '@wordpress/compose': 7.45.0(react@19.3.1)
-      '@wordpress/core-data': 7.45.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/core-data': 7.45.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/data': 10.45.0(react@19.3.1)
       '@wordpress/element': 6.45.0
       '@wordpress/html-entities': 4.45.0
@@ -13980,13 +13991,13 @@ snapshots:
       - stylelint
       - supports-color
 
-  '@wordpress/reusable-blocks@5.45.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
+  '@wordpress/reusable-blocks@5.45.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
     dependencies:
       '@wordpress/base-styles': 7.0.0
-      '@wordpress/block-editor': 15.18.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/block-editor': 15.18.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/blocks': 15.18.0(react@19.3.1)
       '@wordpress/components': 33.0.0(@emotion/is-prop-valid@1.4.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
-      '@wordpress/core-data': 7.45.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/core-data': 7.45.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/data': 10.45.0(react@19.3.1)
       '@wordpress/element': 6.45.0
       '@wordpress/i18n': 6.18.0
@@ -14477,9 +14488,9 @@ snapshots:
       - date-fns
       - stylelint
 
-  '@wordpress/ui@0.11.0(@date-fns/tz@1.4.1)(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
+  '@wordpress/ui@0.11.0(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
     dependencies:
-      '@base-ui/react': 1.4.1(@date-fns/tz@1.4.1)(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
+      '@base-ui/react': 1.4.1(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
       '@wordpress/a11y': 4.45.0
       '@wordpress/compose': 7.45.0(react@19.3.1)
       '@wordpress/element': 6.45.0
@@ -14521,28 +14532,6 @@ snapshots:
       - date-fns
       - stylelint
 
-  '@wordpress/ui@0.12.0(@date-fns/tz@1.4.1)(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
-    dependencies:
-      '@base-ui/react': 1.4.1(@date-fns/tz@1.4.1)(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
-      '@wordpress/a11y': 4.45.0
-      '@wordpress/compose': 7.45.0(react@19.3.1)
-      '@wordpress/element': 6.45.0
-      '@wordpress/i18n': 6.18.0
-      '@wordpress/icons': 13.0.0(react@19.3.1)
-      '@wordpress/keycodes': 4.45.0
-      '@wordpress/primitives': 4.45.0(react@19.3.1)
-      '@wordpress/private-apis': 1.45.0
-      '@wordpress/theme': 0.12.0(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
-      clsx: 2.1.1
-      react: 19.3.1
-      react-dom: 18.3.1(react@19.3.1)
-      tabbable: 6.4.0
-    transitivePeerDependencies:
-      - '@date-fns/tz'
-      - '@types/react'
-      - date-fns
-      - stylelint
-
   '@wordpress/ui@0.12.0(@date-fns/tz@1.4.1)(@types/react@18.3.28)(date-fns@4.1.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(stylelint@16.26.1(typescript@6.0.3))':
     dependencies:
       '@base-ui/react': 1.4.1(@date-fns/tz@1.4.1)(@types/react@18.3.28)(date-fns@4.1.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -14565,9 +14554,31 @@ snapshots:
       - date-fns
       - stylelint
 
-  '@wordpress/ui@0.12.0(@date-fns/tz@1.4.1)(@types/react@18.3.28)(date-fns@4.1.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
+  '@wordpress/ui@0.12.0(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
     dependencies:
-      '@base-ui/react': 1.4.1(@date-fns/tz@1.4.1)(@types/react@18.3.28)(date-fns@4.1.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
+      '@base-ui/react': 1.4.1(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
+      '@wordpress/a11y': 4.45.0
+      '@wordpress/compose': 7.45.0(react@19.3.1)
+      '@wordpress/element': 6.45.0
+      '@wordpress/i18n': 6.18.0
+      '@wordpress/icons': 13.0.0(react@19.3.1)
+      '@wordpress/keycodes': 4.45.0
+      '@wordpress/primitives': 4.45.0(react@19.3.1)
+      '@wordpress/private-apis': 1.45.0
+      '@wordpress/theme': 0.12.0(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      clsx: 2.1.1
+      react: 19.3.1
+      react-dom: 18.3.1(react@19.3.1)
+      tabbable: 6.4.0
+    transitivePeerDependencies:
+      - '@date-fns/tz'
+      - '@types/react'
+      - date-fns
+      - stylelint
+
+  '@wordpress/ui@0.12.0(@types/react@18.3.28)(date-fns@4.1.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
+    dependencies:
+      '@base-ui/react': 1.4.1(@types/react@18.3.28)(date-fns@4.1.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
       '@wordpress/a11y': 4.45.0
       '@wordpress/compose': 7.45.0(react@19.3.1)
       '@wordpress/element': 6.45.0
@@ -14669,11 +14680,11 @@ snapshots:
       - stylelint
       - supports-color
 
-  '@wordpress/views@1.12.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
+  '@wordpress/views@1.12.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))':
     dependencies:
-      '@wordpress/core-data': 7.45.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/core-data': 7.45.0(@emotion/is-prop-valid@1.4.0)(@types/react-dom@18.3.7(@types/react@18.3.28))(@types/react@18.3.28)(date-fns@3.6.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/data': 10.45.0(react@19.3.1)
-      '@wordpress/dataviews': 14.2.0(@date-fns/tz@1.4.1)(@emotion/is-prop-valid@1.4.0)(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
+      '@wordpress/dataviews': 14.2.0(@emotion/is-prop-valid@1.4.0)(@types/react@18.3.28)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)(stylelint@16.26.1(typescript@6.0.3))
       '@wordpress/element': 6.45.0
       '@wordpress/preferences': 4.45.0(@emotion/is-prop-valid@1.4.0)(react-dom@18.3.1(react@19.3.1))(react@19.3.1)
       '@wordpress/private-apis': 1.45.0
@@ -16197,8 +16208,8 @@ snapshots:
       '@babel/parser': 7.29.2
       eslint: 10.3.0
       hermes-parser: 0.25.1
-      zod: 3.25.76
-      zod-validation-error: 4.0.2(zod@3.25.76)
+      zod: 4.6.7
+      zod-validation-error: 4.0.2(zod@4.6.7)
     transitivePeerDependencies:
       - supports-color
 
@@ -18332,6 +18343,11 @@ snapshots:
     dependencies:
       postcss: 8.5.34
 
+  postcss-safe-parser@7.1.0(postcss@8.5.34):
+    dependencies:
+      postcss: 8.5.34
+    optional: true
+
   postcss-scss@4.0.9(postcss@8.5.34):
     dependencies:
       postcss: 8.5.34
@@ -19424,14 +19440,14 @@ snapshots:
       picocolors: 1.1.1
       postcss: 8.5.34
       postcss-resolve-nested-selector: 0.1.7
-      postcss-safe-parser: 7.0.1(postcss@8.5.34)
+      postcss-safe-parser: 7.1.0(postcss@8.5.34)
       postcss-selector-parser: 7.2.1
       postcss-value-parser: 4.2.0
       resolve-from: 5.0.0
       string-width: 4.2.3
       supports-hyperlinks: 3.2.0
       svg-tags: 1.0.0
-      table: 6.9.0
+      table: 6.10.2
       write-file-atomic: 5.0.1
     transitivePeerDependencies:
       - supports-color
@@ -19533,6 +19549,14 @@ snapshots:
       '@pkgr/core': 0.2.9
 
   tabbable@6.4.0: {}
+
+  table@6.10.2:
+    dependencies:
+      ajv: 8.20.0
+      slice-ansi: 4.0.0
+      string-width: 4.2.3
+      strip-ansi: 6.0.1
+    optional: true
 
   table@6.9.0:
     dependencies:
@@ -20220,11 +20244,9 @@ snapshots:
 
   yoctocolors-cjs@2.1.3: {}
 
-  zod-validation-error@4.0.2(zod@3.25.76):
+  zod-validation-error@4.0.2(zod@4.6.7):
     dependencies:
-      zod: 3.25.76
-
-  zod@3.25.76: {}
+      zod: 4.6.7
 
   zod@4.6.7: {}
 
