@@ -5,3 +5,6 @@ packages:
   - plugins/*/routes/*
 
 minimumReleaseAge: 10080
+
+overrides:
+  '@wordpress/build>postcss': ^8.5.18
