@@ -54,7 +54,7 @@
   "devDependencies": {
     "@babel/core": "7.29.0",
     "@wordpress/build": "0.13.0",
-    "@wordpress/scripts": "32.1.0",
+    "@wordpress/scripts": "37.3.0",
     "browserslist": "4.29.6"
   }
 }

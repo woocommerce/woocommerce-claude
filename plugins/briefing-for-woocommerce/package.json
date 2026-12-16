@@ -17,6 +17,6 @@
     "postinstall": "XDEBUG_MODE=off composer install --quiet"
   },
   "devDependencies": {
-    "@wordpress/scripts": "32.1.0"
+    "@wordpress/scripts": "37.3.0"
   }
 }
