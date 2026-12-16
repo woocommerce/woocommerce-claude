@@ -19,6 +19,6 @@
     "start": "pnpm --dir plugins/woocommerce-for-claude run start"
   },
   "devDependencies": {
-    "@wordpress/env": "11.5.0"
+    "@wordpress/env": "12.3.0"
   }
 }
