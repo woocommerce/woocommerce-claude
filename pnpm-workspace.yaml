@@ -11,3 +11,31 @@ overrides:
   '@wordpress/build>postcss': ^8.5.18
   '@php-wasm/node>ws': ^8.23.0
   '@php-wasm/xdebug-bridge>ws': ^8.23.0
+
+# These packages require ws without declaring it. Without this they load the
+# hoisted copy, and ws 7 breaks outbound requests from PHP in wp-env.
+packageExtensions:
+  '@php-wasm/node-5-2':
+    dependencies:
+      ws: ^8.23.4
+  '@php-wasm/node-7-4':
+    dependencies:
+      ws: ^8.23.4
+  '@php-wasm/node-8-0':
+    dependencies:
+      ws: ^8.23.4
+  '@php-wasm/node-8-1':
+    dependencies:
+      ws: ^8.23.4
+  '@php-wasm/node-8-2':
+    dependencies:
+      ws: ^8.23.4
+  '@php-wasm/node-8-3':
+    dependencies:
+      ws: ^8.23.4
+  '@php-wasm/node-8-4':
+    dependencies:
+      ws: ^8.23.4
+  '@php-wasm/node-8-5':
+    dependencies:
+      ws: ^8.23.4
