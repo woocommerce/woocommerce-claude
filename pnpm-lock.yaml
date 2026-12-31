@@ -8247,8 +8247,8 @@ packages:
     resolution: {integrity: sha512-OTIk8iR8/aCRWBqvxrzxR0hgxWpnYBblY1S5hDWBQfk/VFmJwzmJgQFN3WsoUKHISv2eAwe+PpbUzyL1CKTLXg==}
     engines: {node: ^20.17.0 || >=22.9.0}
 
-  ws@7.5.14:
-    resolution: {integrity: sha512-u9Oi2nQ8SZnTUAf6spLLKF5TyqoG3Nbbrd4ai6Sjo4P24bycDewhQqtNMIg4bFpnpH/TD4qk4IuAVhT0HIIqug==}
+  ws@7.5.16:
+    resolution: {integrity: sha512-8CbXTtQSYrAg8TnuSFQ6ZDRN/hNd5hgzFIaB5M+qintUkMQdDJZ0tfKFUP7J4ZMpv4QKhSohzr+DJvxOJx75PQ==}
     engines: {node: '>=8.3.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -8259,8 +8259,8 @@ packages:
       utf-8-validate:
         optional: true
 
-  ws@8.23.1:
-    resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
+  ws@8.23.4:
+    resolution: {integrity: sha512-fCvBW950sCPQdxt9hnxMvBNfEuoVX+yoX47AfFV1lrNkH2UVa51ek9M44MbNYqJ8yL6akB3JNdzSYGjeDv3DMw==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -10402,7 +10402,7 @@ snapshots:
       '@php-wasm/universal': 3.1.68
       '@php-wasm/util': 3.1.68
       wasm-feature-detect: 1.8.0
-      ws: 8.23.1
+      ws: 8.23.4
     optionalDependencies:
       fs-ext-extra-prebuilt: 2.2.17
     transitivePeerDependencies:
@@ -10438,7 +10438,7 @@ snapshots:
     dependencies:
       '@php-wasm/logger': 3.1.68
       '@php-wasm/universal': 3.1.68
-      ws: 8.23.1
+      ws: 8.23.4
       xml2js: 0.6.2
       yargs: 17.7.2
     transitivePeerDependencies:
@@ -18454,7 +18454,7 @@ snapshots:
       devtools-protocol: 0.0.1724436
       typed-query-selector: 2.12.4
       webdriver-bidi-protocol: 1.0.2
-      ws: 8.23.1
+      ws: 8.23.4
     transitivePeerDependencies:
       - bufferutil
       - proxy-agent
@@ -19960,7 +19960,7 @@ snapshots:
       opener: 1.5.2
       picocolors: 1.1.1
       sirv: 2.0.4
-      ws: 7.5.14
+      ws: 7.5.16
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -19992,7 +19992,7 @@ snapshots:
       schema-utils: 4.8.6(webpack@5.113.0)
     optionalDependencies:
       webpack: 5.113.0(cssnano@6.0.1(postcss@8.5.34))(esbuild@0.27.7)(postcss@8.5.34)(webpack-cli@5.1.4)
-      ws: 8.23.1
+      ws: 8.23.4
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -20023,7 +20023,7 @@ snapshots:
       serve-index: 1.9.2
       tinyglobby: 0.2.17
       webpack-dev-middleware: 8.7.4(webpack@5.113.0)
-      ws: 8.23.1
+      ws: 8.23.4
     optionalDependencies:
       webpack: 5.113.0(cssnano@6.0.1(postcss@8.5.34))(esbuild@0.27.7)(postcss@8.5.34)(webpack-cli@5.1.4)
       webpack-cli: 5.1.4(webpack-bundle-analyzer@4.10.2)(webpack-dev-server@6.2.1)(webpack@5.113.0)
@@ -20179,9 +20179,9 @@ snapshots:
     dependencies:
       signal-exit: 4.1.0
 
-  ws@7.5.14: {}
+  ws@7.5.16: {}
 
-  ws@8.23.1: {}
+  ws@8.23.4: {}
 
   wsl-utils@1.0.1:
     dependencies:
