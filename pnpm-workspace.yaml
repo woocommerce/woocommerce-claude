@@ -7,6 +7,7 @@ packages:
 minimumReleaseAge: 10080
 
 overrides:
+  'css-select>domutils': ^4.1.2
   '@wordpress/build>postcss': ^8.5.18
   '@php-wasm/node>ws': ^8.23.0
   '@php-wasm/xdebug-bridge>ws': ^8.23.0
